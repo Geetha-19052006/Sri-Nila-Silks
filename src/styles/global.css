@@ -302,3 +302,31 @@ h6,
     display: none;
   }
 }
+
+.hero-editorial-slide--kids > img {
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center top !important;
+}
+
+.hero-editorial-slide--kids .hero-editorial-copy {
+  width: min(430px, 42vw);
+}
+
+.hero-editorial-slide--kids .hero-editorial-overlay {
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.25) 48%, transparent 100%);
+}
+
+@media (max-width: 760px) {
+  .hero-editorial-kids-active .hero-editorial-slide--kids > img {
+    inset: 0 !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+  }
+
+  .hero-editorial-kids-active .hero-editorial-slide--kids .hero-editorial-overlay {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.25) 48%, transparent 100%);
+  }
+}
