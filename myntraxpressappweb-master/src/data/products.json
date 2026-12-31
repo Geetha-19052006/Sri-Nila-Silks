@@ -1,0 +1,3392 @@
+[
+  {
+    "id": 1,
+    "name": "Kanchipuram Silk Saree - Style 01",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 3630,
+    "originalPrice": 5040,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-8.jpg",
+    "images": [
+      "/assets/image-8.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Soft Silk Saree - Style 02",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 4270,
+    "originalPrice": 5540,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-9.jpg",
+    "images": [
+      "/assets/image-9.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 19,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory",
+      "Gold"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Cotton Saree - Style 03",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 4960,
+    "originalPrice": 6050,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-10.jpg",
+    "images": [
+      "/assets/image-10.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 20,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal",
+      "Navy"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Banarasi Silk Saree - Style 04",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 5700,
+    "originalPrice": 6550,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-11.jpg",
+    "images": [
+      "/assets/image-11.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 21,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Wedding Silk Saree - Style 05",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 5080,
+    "originalPrice": 7060,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-12.jpg",
+    "images": [
+      "/assets/image-12.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 22,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy",
+      "Rose"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Designer Saree - Style 06",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 3880,
+    "originalPrice": 5040,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-13.jpg",
+    "images": [
+      "/assets/image-13.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 23,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green",
+      "Ivory"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Traditional Silk Saree - Style 07",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 4540,
+    "originalPrice": 5540,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-14.jpg",
+    "images": [
+      "/assets/image-14.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 24,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Printed Cotton Saree - Style 08",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 5260,
+    "originalPrice": 6050,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-15.jpg",
+    "images": [
+      "/assets/image-15.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 25,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory",
+      "Gold"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Bridal Saree - Style 09",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 4720,
+    "originalPrice": 6550,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-16.jpg",
+    "images": [
+      "/assets/image-16.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 26,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal",
+      "Navy"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Classic Silk Saree - Style 10",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 5440,
+    "originalPrice": 7060,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-17.jpg",
+    "images": [
+      "/assets/image-17.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 27,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Festive Saree - Style 11",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 4130,
+    "originalPrice": 5040,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-18.jpg",
+    "images": [
+      "/assets/image-18.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 28,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy",
+      "Rose"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Handloom Saree - Style 12",
+    "description": "A thoughtfully selected sarees style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 4820,
+    "originalPrice": 5540,
+    "category": "WOMEN",
+    "subcategory": "Sarees",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-19.jpg",
+    "images": [
+      "/assets/image-19.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 29,
+    "features": [
+      "Sri Nila Silks selection",
+      "For sarees",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green",
+      "Ivory"
+    ],
+    "sizes": [
+      "Free"
+    ],
+    "tags": [
+      "women",
+      "sarees",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Embroidered Salwar Suit - Style 01",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2250,
+    "originalPrice": 3120,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-35.jpg",
+    "images": [
+      "/assets/image-35.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Cotton Salwar Suit - Style 02",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2640,
+    "originalPrice": 3430,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-36.jpg",
+    "images": [
+      "/assets/image-36.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 19,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory",
+      "Gold"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Anarkali Suit Set - Style 03",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 3070,
+    "originalPrice": 3740,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-37.jpg",
+    "images": [
+      "/assets/image-37.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 20,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Straight-Cut Suit Set - Style 04",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 3530,
+    "originalPrice": 4060,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-38.jpg",
+    "images": [
+      "/assets/image-38.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 21,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Festive Salwar Suit - Style 05",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 3150,
+    "originalPrice": 4370,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-39.jpg",
+    "images": [
+      "/assets/image-39.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 22,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy",
+      "Rose"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Printed Salwar Set - Style 06",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2400,
+    "originalPrice": 3120,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-40.jpg",
+    "images": [
+      "/assets/image-40.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 23,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green",
+      "Ivory"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Churidar Suit Set - Style 07",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2810,
+    "originalPrice": 3430,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-41.jpg",
+    "images": [
+      "/assets/image-41.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 24,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Everyday Salwar Suit - Style 08",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 3250,
+    "originalPrice": 3740,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-42.jpg",
+    "images": [
+      "/assets/image-42.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 25,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory",
+      "Gold"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Silk-Blend Suit Set - Style 09",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2920,
+    "originalPrice": 4060,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-43.jpg",
+    "images": [
+      "/assets/image-43.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 26,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Traditional Salwar Suit - Style 10",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 3360,
+    "originalPrice": 4370,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-44.jpg",
+    "images": [
+      "/assets/image-44.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 27,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Occasion Suit Set - Style 11",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2560,
+    "originalPrice": 3120,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-45.jpg",
+    "images": [
+      "/assets/image-45.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 28,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy",
+      "Rose"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Classic Salwar Suit - Style 12",
+    "description": "A thoughtfully selected salwar suits style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2980,
+    "originalPrice": 3430,
+    "category": "WOMEN",
+    "subcategory": "Salwar Suits",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-46.jpg",
+    "images": [
+      "/assets/image-46.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 29,
+    "features": [
+      "Sri Nila Silks selection",
+      "For salwar suits",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green",
+      "Ivory"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "salwar-suits",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Festive Lehenga Set - Style 01",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 5880,
+    "originalPrice": 8160,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-50.jpg",
+    "images": [
+      "/assets/image-50.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Embroidered Lehenga - Style 02",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 6910,
+    "originalPrice": 8980,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-51.jpg",
+    "images": [
+      "/assets/image-51.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 19,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory",
+      "Gold"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Wedding Lehenga Set - Style 03",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 8030,
+    "originalPrice": 9790,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-52.jpg",
+    "images": [
+      "/assets/image-52.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 20,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Printed Lehenga Set - Style 04",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 9230,
+    "originalPrice": 10610,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-53.jpg",
+    "images": [
+      "/assets/image-53.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 21,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Silk-Blend Lehenga - Style 05",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 8220,
+    "originalPrice": 11420,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-54.jpg",
+    "images": [
+      "/assets/image-54.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 22,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy",
+      "Rose"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Occasion Lehenga Set - Style 06",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 6280,
+    "originalPrice": 8160,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-55.jpg",
+    "images": [
+      "/assets/image-55.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 23,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green",
+      "Ivory"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Classic Lehenga - Style 07",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 7360,
+    "originalPrice": 8980,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-56.jpg",
+    "images": [
+      "/assets/image-56.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 24,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Traditional Lehenga - Style 08",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 8520,
+    "originalPrice": 9790,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-57.jpg",
+    "images": [
+      "/assets/image-57.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 25,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory",
+      "Gold"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Celebration Lehenga - Style 09",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 7640,
+    "originalPrice": 10610,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-58.jpg",
+    "images": [
+      "/assets/image-58.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 26,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Designer Lehenga Set - Style 10",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 8790,
+    "originalPrice": 11420,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-59.jpg",
+    "images": [
+      "/assets/image-59.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 27,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Graceful Lehenga - Style 11",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 6690,
+    "originalPrice": 8160,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-60.jpg",
+    "images": [
+      "/assets/image-60.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 28,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy",
+      "Rose"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Statement Lehenga - Style 12",
+    "description": "A thoughtfully selected lehengas style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 7810,
+    "originalPrice": 8980,
+    "category": "WOMEN",
+    "subcategory": "Lehengas",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-61.jpg",
+    "images": [
+      "/assets/image-61.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 29,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lehengas",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green",
+      "Ivory"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lehengas",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Everyday Cotton Kurti - Style 01",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1210,
+    "originalPrice": 1680,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-21.jpg",
+    "images": [
+      "/assets/image-21.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Printed Kurti - Style 02",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1420,
+    "originalPrice": 1850,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-22.jpg",
+    "images": [
+      "/assets/image-22.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 19,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory",
+      "Gold"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Straight Kurti - Style 03",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1660,
+    "originalPrice": 2020,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-23.jpg",
+    "images": [
+      "/assets/image-23.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 20,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Anarkali Kurti - Style 04",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1900,
+    "originalPrice": 2180,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-24.jpg",
+    "images": [
+      "/assets/image-24.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 21,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Festive Kurti - Style 05",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1690,
+    "originalPrice": 2350,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-25.jpg",
+    "images": [
+      "/assets/image-25.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 22,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy",
+      "Rose"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Embroidered Kurti - Style 06",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1290,
+    "originalPrice": 1680,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-26.jpg",
+    "images": [
+      "/assets/image-26.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 23,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green",
+      "Ivory"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Long Kurti - Style 07",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1520,
+    "originalPrice": 1850,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-27.jpg",
+    "images": [
+      "/assets/image-27.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 24,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Casual Kurti - Style 08",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1760,
+    "originalPrice": 2020,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-28.jpg",
+    "images": [
+      "/assets/image-28.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 25,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory",
+      "Gold"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Classic Kurti - Style 09",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1570,
+    "originalPrice": 2180,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-29.jpg",
+    "images": [
+      "/assets/image-29.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 26,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Floral Kurti - Style 10",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1810,
+    "originalPrice": 2350,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-30.jpg",
+    "images": [
+      "/assets/image-30.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 27,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Workwear Kurti - Style 11",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1380,
+    "originalPrice": 1680,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-31.jpg",
+    "images": [
+      "/assets/image-31.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 28,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy",
+      "Rose"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Occasion Kurti - Style 12",
+    "description": "A thoughtfully selected kurtis style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1610,
+    "originalPrice": 1850,
+    "category": "WOMEN",
+    "subcategory": "Kurtis",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-32.jpg",
+    "images": [
+      "/assets/image-32.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 29,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kurtis",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green",
+      "Ivory"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "kurtis",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Cotton Lounge Set - Style 01",
+    "description": "A thoughtfully selected lounge wear style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1300,
+    "originalPrice": 1800,
+    "category": "WOMEN",
+    "subcategory": "Lounge Wear",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/lifestyle/lounge-product-1.jpg",
+    "images": [
+      "/assets/lifestyle/lounge-product-1.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lounge wear",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lounge-wear",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Soft Lounge Set - Style 02",
+    "description": "A thoughtfully selected lounge wear style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1520,
+    "originalPrice": 1980,
+    "category": "WOMEN",
+    "subcategory": "Lounge Wear",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/lifestyle/lounge-product-2.jpg",
+    "images": [
+      "/assets/lifestyle/lounge-product-2.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 19,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lounge wear",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory",
+      "Gold"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lounge-wear",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Printed Lounge Set - Style 03",
+    "description": "A thoughtfully selected lounge wear style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1770,
+    "originalPrice": 2160,
+    "category": "WOMEN",
+    "subcategory": "Lounge Wear",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/lifestyle/lounge-product-3.jpg",
+    "images": [
+      "/assets/lifestyle/lounge-product-3.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 20,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lounge wear",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lounge-wear",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Relaxed Lounge Set - Style 04",
+    "description": "A thoughtfully selected lounge wear style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2040,
+    "originalPrice": 2340,
+    "category": "WOMEN",
+    "subcategory": "Lounge Wear",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/lifestyle/lounge-product-4.jpg",
+    "images": [
+      "/assets/lifestyle/lounge-product-4.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 21,
+    "features": [
+      "Sri Nila Silks selection",
+      "For lounge wear",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold",
+      "Green"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "tags": [
+      "women",
+      "lounge-wear",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Everyday Tote Bag - Style 01",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1640,
+    "originalPrice": 2280,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-64.jpg",
+    "images": [
+      "/assets/image-64.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Structured Handbag - Style 02",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1930,
+    "originalPrice": 2510,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-65.jpg",
+    "images": [
+      "/assets/image-65.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 19,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Classic Shoulder Bag - Style 03",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2250,
+    "originalPrice": 2740,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-66.jpg",
+    "images": [
+      "/assets/image-66.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 20,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Woven Tote Bag - Style 04",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2580,
+    "originalPrice": 2960,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-67.jpg",
+    "images": [
+      "/assets/image-67.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 21,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Compact Sling Bag - Style 05",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2300,
+    "originalPrice": 3190,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-68.jpg",
+    "images": [
+      "/assets/image-68.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 22,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Textured Handbag - Style 06",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1760,
+    "originalPrice": 2280,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-69.jpg",
+    "images": [
+      "/assets/image-69.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 23,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Everyday Satchel - Style 07",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2060,
+    "originalPrice": 2510,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-70.jpg",
+    "images": [
+      "/assets/image-70.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 24,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Minimal Shoulder Bag - Style 08",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2380,
+    "originalPrice": 2740,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-71.jpg",
+    "images": [
+      "/assets/image-71.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 25,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Roomy Tote Bag - Style 09",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2130,
+    "originalPrice": 2960,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-72.jpg",
+    "images": [
+      "/assets/image-72.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 26,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Occasion Clutch - Style 10",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2460,
+    "originalPrice": 3190,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-73.jpg",
+    "images": [
+      "/assets/image-73.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 27,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Classic Sling Bag - Style 11",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1870,
+    "originalPrice": 2280,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-74.jpg",
+    "images": [
+      "/assets/image-74.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 28,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Carry-All Tote - Style 12",
+    "description": "A thoughtfully selected handbags style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2180,
+    "originalPrice": 2510,
+    "category": "WOMEN",
+    "subcategory": "Handbags",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-75.jpg",
+    "images": [
+      "/assets/image-75.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 29,
+    "features": [
+      "Sri Nila Silks selection",
+      "For handbags",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "sizes": [],
+    "tags": [
+      "women",
+      "handbags",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Girls Festive Kurta Set - Style 01",
+    "description": "A thoughtfully selected girls' ethnic wear style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1470,
+    "originalPrice": 2040,
+    "category": "KIDS",
+    "subcategory": "Girls' Ethnic Wear",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/kids/girls-ethnic.jpg",
+    "images": [
+      "/assets/kids/girls-ethnic.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For girls' ethnic wear",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "tags": [
+      "kids",
+      "girls-ethnic-wear",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Girls Cotton Day Dress - Style 01",
+    "description": "A thoughtfully selected girls' dresses style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1120,
+    "originalPrice": 1560,
+    "category": "KIDS",
+    "subcategory": "Girls' Dresses",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/kids/girls-dresses.jpg",
+    "images": [
+      "/assets/kids/girls-dresses.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For girls' dresses",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "tags": [
+      "kids",
+      "girls-dresses",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Girls Casual Top Set - Style 01",
+    "description": "A thoughtfully selected girls' casual wear style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 820,
+    "originalPrice": 1140,
+    "category": "KIDS",
+    "subcategory": "Girls' Casual Wear",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/kids/girls-casual.jpg",
+    "images": [
+      "/assets/kids/girls-casual.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For girls' casual wear",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "tags": [
+      "kids",
+      "girls-casual-wear",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Girls Party Frock - Style 01",
+    "description": "A thoughtfully selected girls' party wear style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1810,
+    "originalPrice": 2520,
+    "category": "KIDS",
+    "subcategory": "Girls' Party Wear",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/kids/party-wear.jpg",
+    "images": [
+      "/assets/kids/party-wear.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For girls' party wear",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "tags": [
+      "kids",
+      "girls-party-wear",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Boys Kurta Set - Style 01",
+    "description": "A thoughtfully selected boys' ethnic wear style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1560,
+    "originalPrice": 2160,
+    "category": "KIDS",
+    "subcategory": "Boys' Ethnic Wear",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/kids/boys-ethnic.jpg",
+    "images": [
+      "/assets/kids/boys-ethnic.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For boys' ethnic wear",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "tags": [
+      "kids",
+      "boys-ethnic-wear",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Boys Cotton Shirt Set - Style 01",
+    "description": "A thoughtfully selected boys' clothing style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 950,
+    "originalPrice": 1320,
+    "category": "KIDS",
+    "subcategory": "Boys' Clothing",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/kids/boys-clothing.jpg",
+    "images": [
+      "/assets/kids/boys-clothing.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For boys' clothing",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "tags": [
+      "kids",
+      "boys-clothing",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Boys Party Kurta Set - Style 01",
+    "description": "A thoughtfully selected boys' party wear style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1900,
+    "originalPrice": 2640,
+    "category": "KIDS",
+    "subcategory": "Boys' Party Wear",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/kids/boys-party.jpg",
+    "images": [
+      "/assets/kids/boys-party.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For boys' party wear",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose",
+      "Teal"
+    ],
+    "sizes": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "tags": [
+      "kids",
+      "boys-party-wear",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Kids Hair Accessories - Style 01",
+    "description": "A thoughtfully selected kids accessories style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 480,
+    "originalPrice": 660,
+    "category": "KIDS",
+    "subcategory": "Kids Accessories",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/kids/kids-accessories.jpg",
+    "images": [
+      "/assets/kids/kids-accessories.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For kids accessories",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose"
+    ],
+    "sizes": [],
+    "tags": [
+      "kids",
+      "kids-accessories",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Insulated Water Bottle - Style 01",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 560,
+    "originalPrice": 780,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-80.jpg",
+    "images": [
+      "/assets/image-80.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Stainless Steel Bottle - Style 02",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 660,
+    "originalPrice": 860,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-81.jpg",
+    "images": [
+      "/assets/image-81.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 19,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Everyday Water Bottle - Style 03",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 770,
+    "originalPrice": 940,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-82.jpg",
+    "images": [
+      "/assets/image-82.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 20,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Travel Bottle - Style 04",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 880,
+    "originalPrice": 1010,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-83.jpg",
+    "images": [
+      "/assets/image-83.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 21,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Reusable Steel Bottle - Style 05",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 780,
+    "originalPrice": 1090,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-84.jpg",
+    "images": [
+      "/assets/image-84.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 22,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Compact Water Bottle - Style 06",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 600,
+    "originalPrice": 780,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-85.jpg",
+    "images": [
+      "/assets/image-85.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 23,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Classic Bottle - Style 07",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 710,
+    "originalPrice": 860,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-86.jpg",
+    "images": [
+      "/assets/image-86.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 24,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Daily Hydration Bottle - Style 08",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 820,
+    "originalPrice": 940,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-87.jpg",
+    "images": [
+      "/assets/image-87.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 25,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Double-Wall Bottle - Style 09",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 730,
+    "originalPrice": 1010,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-88.jpg",
+    "images": [
+      "/assets/image-88.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 26,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Lightweight Bottle - Style 10",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 840,
+    "originalPrice": 1090,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-89.jpg",
+    "images": [
+      "/assets/image-89.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 27,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Home Water Bottle - Style 11",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 640,
+    "originalPrice": 780,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-90.jpg",
+    "images": [
+      "/assets/image-90.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 28,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "On-the-Go Bottle - Style 12",
+    "description": "A thoughtfully selected bottles style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 750,
+    "originalPrice": 860,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bottles",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-91.jpg",
+    "images": [
+      "/assets/image-91.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 29,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bottles",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bottles",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Printed Bed Cover - Style 01",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1640,
+    "originalPrice": 2280,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-93.jpg",
+    "images": [
+      "/assets/image-93.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 18,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Cotton Bed Cover - Style 02",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1930,
+    "originalPrice": 2510,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-94.jpg",
+    "images": [
+      "/assets/image-94.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 19,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Floral Bed Cover - Style 03",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2250,
+    "originalPrice": 2740,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-95.jpg",
+    "images": [
+      "/assets/image-95.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 20,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Classic Bed Cover - Style 04",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2580,
+    "originalPrice": 2960,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-96.jpg",
+    "images": [
+      "/assets/image-96.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 21,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Everyday Bed Cover - Style 05",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2300,
+    "originalPrice": 3190,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-97.jpg",
+    "images": [
+      "/assets/image-97.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 22,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Textured Bed Cover - Style 06",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1760,
+    "originalPrice": 2280,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-98.jpg",
+    "images": [
+      "/assets/image-98.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 23,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Double Bed Cover - Style 07",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2060,
+    "originalPrice": 2510,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-99.jpg",
+    "images": [
+      "/assets/image-99.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 24,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Rose"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Bedroom Bed Cover - Style 08",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2380,
+    "originalPrice": 2740,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-100.jpg",
+    "images": [
+      "/assets/image-100.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 25,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Ivory"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Soft Bed Cover - Style 09",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2130,
+    "originalPrice": 2960,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-101.jpg",
+    "images": [
+      "/assets/image-101.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 26,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Teal"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Traditional Bed Cover - Style 10",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2460,
+    "originalPrice": 3190,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-102.jpg",
+    "images": [
+      "/assets/image-102.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 27,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Patterned Bed Cover - Style 11",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 1870,
+    "originalPrice": 2280,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-103.jpg",
+    "images": [
+      "/assets/image-103.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 28,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Navy"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Decorative Bed Cover - Style 12",
+    "description": "A thoughtfully selected bed covers style from Sri Nila Silks, Kovilpatti. Please refer to the listing details for available colour, size and care information.",
+    "price": 2180,
+    "originalPrice": 2510,
+    "category": "HOME & LIFESTYLE",
+    "subcategory": "Bed Covers",
+    "brand": "Sri Nila Silks",
+    "rating": 0,
+    "reviewCount": 0,
+    "image": "/assets/image-104.jpg",
+    "images": [
+      "/assets/image-104.jpg"
+    ],
+    "inStock": true,
+    "stockCount": 29,
+    "features": [
+      "Sri Nila Silks selection",
+      "For bed covers",
+      "Sample catalog information"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "sizes": [],
+    "tags": [
+      "home-lifestyle",
+      "bed-covers",
+      "sri-nila-silks"
+    ]
+  }
+]

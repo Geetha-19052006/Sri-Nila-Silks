@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "name": "Women",
+    "slug": "women",
+    "icon": "User",
+    "description": "Sarees and considered ethnic wear from Sri Nila Silks.",
+    "subcategories": [
+      {
+        "id": 1,
+        "name": "Sarees",
+        "slug": "sarees",
+        "productCount": 12,
+        "image": "/assets/image-8.jpg",
+        "description": "Explore sarees at Sri Nila Silks."
+      },
+      {
+        "id": 2,
+        "name": "Salwar Suits",
+        "slug": "salwar-suits",
+        "productCount": 12,
+        "image": "/assets/image-35.jpg",
+        "description": "Explore salwar suits at Sri Nila Silks."
+      },
+      {
+        "id": 3,
+        "name": "Lehengas",
+        "slug": "lehengas",
+        "productCount": 12,
+        "image": "/assets/image-50.jpg",
+        "description": "Explore lehengas at Sri Nila Silks."
+      },
+      {
+        "id": 4,
+        "name": "Kurtis",
+        "slug": "kurtis",
+        "productCount": 12,
+        "image": "/assets/image-21.jpg",
+        "description": "Explore kurtis at Sri Nila Silks."
+      },
+      {
+        "id": 5,
+        "name": "Lounge Wear",
+        "slug": "lounge-wear",
+        "productCount": 4,
+        "image": "/assets/lifestyle/lounge-product-1.jpg",
+        "description": "Explore lounge wear at Sri Nila Silks."
+      },
+      {
+        "id": 6,
+        "name": "Handbags",
+        "slug": "handbags",
+        "productCount": 12,
+        "image": "/assets/image-64.jpg",
+        "description": "Explore handbags at Sri Nila Silks."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Kids",
+    "slug": "kids",
+    "icon": "Baby",
+    "description": "Thoughtful styles for little celebrations and everyday moments.",
+    "subcategories": [
+      {
+        "id": 7,
+        "name": "Girls' Ethnic Wear",
+        "slug": "girls-ethnic-wear",
+        "productCount": 8,
+        "image": "/assets/kids/girls-ethnic.jpg",
+        "description": "Explore girls' ethnic wear at Sri Nila Silks."
+      },
+      {
+        "id": 8,
+        "name": "Girls' Dresses",
+        "slug": "girls-dresses",
+        "productCount": 8,
+        "image": "/assets/kids/girls-dresses.jpg",
+        "description": "Explore girls' dresses at Sri Nila Silks."
+      },
+      {
+        "id": 9,
+        "name": "Girls' Casual Wear",
+        "slug": "girls-casual-wear",
+        "productCount": 8,
+        "image": "/assets/kids/girls-casual.jpg",
+        "description": "Explore girls' casual wear at Sri Nila Silks."
+      },
+      {
+        "id": 10,
+        "name": "Girls' Party Wear",
+        "slug": "girls-party-wear",
+        "productCount": 8,
+        "image": "/assets/kids/party-wear.jpg",
+        "description": "Explore girls' party wear at Sri Nila Silks."
+      },
+      {
+        "id": 11,
+        "name": "Boys' Ethnic Wear",
+        "slug": "boys-ethnic-wear",
+        "productCount": 8,
+        "image": "/assets/kids/boys-ethnic.jpg",
+        "description": "Explore boys' ethnic wear at Sri Nila Silks."
+      },
+      {
+        "id": 12,
+        "name": "Boys' Clothing",
+        "slug": "boys-clothing",
+        "productCount": 8,
+        "image": "/assets/kids/boys-clothing.jpg",
+        "description": "Explore boys' clothing at Sri Nila Silks."
+      },
+      {
+        "id": 13,
+        "name": "Boys' Party Wear",
+        "slug": "boys-party-wear",
+        "productCount": 8,
+        "image": "/assets/kids/boys-party.jpg",
+        "description": "Explore boys' party wear at Sri Nila Silks."
+      },
+      {
+        "id": 14,
+        "name": "Kids Accessories",
+        "slug": "kids-accessories",
+        "productCount": 8,
+        "image": "/assets/kids/kids-accessories.jpg",
+        "description": "Explore kids accessories at Sri Nila Silks."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Home and Lifestyle",
+    "slug": "home-lifestyle",
+    "icon": "Home",
+    "description": "Useful pieces for home and everyday living.",
+    "subcategories": [
+      {
+        "id": 15,
+        "name": "Bottles",
+        "slug": "bottles",
+        "productCount": 12,
+        "image": "/assets/image-80.jpg",
+        "description": "Explore bottles at Sri Nila Silks."
+      },
+      {
+        "id": 16,
+        "name": "Bed Covers",
+        "slug": "bed-covers",
+        "productCount": 12,
+        "image": "/assets/image-93.jpg",
+        "description": "Explore bed covers at Sri Nila Silks."
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+Sample fashion photography used for the Kids and Lounge Wear collections.
+All photos are hosted locally under public/assets and are credited here for reference.
+
+Kids: girls-ethnic.jpg — Joydeep Sensarma, https://unsplash.com/photos/two-young-girls-in-traditional-indian-clothing-holding-sticks-8wFt5tBHRHQ
+Kids: girls-dresses.jpg — Kayan Baby, https://unsplash.com/photos/girl-wearing-orange-dress-04ZMnFOPRdQ
+Kids: boys-ethnic.jpg — Vinay Manda, https://unsplash.com/photos/two-children-pose-in-traditional-clothing-z4MCZzsyY98
+Kids: boys-party.jpg — Atiyeh Fathi, https://unsplash.com/photos/young-boy-in-stylish-outfit-stands-against-black-background-GwxssjtH4yE
+Kids: party-wear.jpg — Joydeep Sensarma, https://unsplash.com/photos/a-girl-in-a-red-dress-holding-a-pair-of-sticks-6MkllyTuDUg
+Kids: girls-casual.jpg — atelierbyvineeth, https://unsplash.com/photos/young-girl-in-overalls-holding-onto-a-chair-Kxeen4rdQFg
+Kids: boys-clothing.jpg — Cristina Anne Costello, https://unsplash.com/photos/a-young-boy-in-a-blue-shirt-posing-for-a-picture-XxBlEctQa3c
+Kids: kids-accessories.jpg — David Vilches, https://unsplash.com/photos/a-young-girl-with-a-white-clip-in-her-hair-4U-bU61CWOs
+Lounge Wear: lounge-wear.jpg — MANITO SILK, https://unsplash.com/photos/woman-wearing-a-grey-loungewear-set-indoors-JnaE8DVckB4
+Lounge Wear: lounge-product-1.jpg — MANITO SILK, https://unsplash.com/photos/woman-in-patterned-pajamas-standing-in-a-room-z6wFY6ZYdR0
+Lounge Wear: lounge-product-2.jpg — MANITO SILK, https://unsplash.com/photos/woman-in-satin-pajamas-posing-in-a-room-nGND8cvV2S4
+Lounge Wear: lounge-product-3.jpg — MANITO SILK, https://unsplash.com/photos/a-woman-wearing-a-white-loungewear-set-indoors-WdjIQj0m9QI
+Lounge Wear: lounge-product-4.jpg — MANITO SILK, https://unsplash.com/photos/a-woman-in-a-pink-silk-pajama-set-bzfvE8uuf8c
+License: https://unsplash.com/license

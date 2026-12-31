@@ -1,0 +1,23 @@
+﻿.explore-top-brands{padding:48px 0 52px;background:#fff}
+.explore-top-brands-inner{width:min(1280px,calc(100% - 56px));margin:0 auto}
+.explore-top-brands-heading{margin:0 0 32px;text-align:center}
+.explore-top-brands-heading .eyebrow{color:#c8a96a}
+
+
+.explore-top-brands-controls{display:flex;justify-content:flex-end;gap:8px;margin:-12px 0 8px}
+.explore-top-brands-controls button{display:grid;width:36px;height:36px;place-items:center;border:1px solid #e8dfd1;border-radius:50%;background:#fff;color:#10428c;box-shadow:0 2px 8px rgba(0,0,0,.08);cursor:pointer;transition:background .2s,color .2s}
+.explore-top-brands-controls button:hover{background:#10428c;color:#fff}
+.explore-top-brands-controls button:focus-visible{outline:2px solid #10428c;outline-offset:2px}
+.explore-top-brands-grid{display:flex;gap:16px;overflow-x:auto;overscroll-behavior-x:contain;padding:0 1px 8px;scroll-behavior:smooth;scroll-snap-type:x mandatory;scrollbar-width:none}
+.explore-top-brands-grid::-webkit-scrollbar{display:none}
+.explore-brand-card{display:flex;flex:0 0 72%;min-width:0;flex-direction:column;align-items:center;scroll-snap-align:start;border:0;border-radius:0;padding:12px;background:#f4f4f4;color:#262626;text-align:center;cursor:pointer;transition:box-shadow .2s ease}
+.explore-brand-card:hover{box-shadow:0 5px 16px rgba(0,0,0,.08)}
+.explore-brand-card:focus-visible{outline:2px solid #10428c;outline-offset:2px}
+.explore-brand-image{display:block;width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:12px;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.explore-brand-image>img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.explore-brand-placeholder{display:block;width:100%;height:100%;background:#fff}
+.explore-brand-mark{display:flex;height:28px;align-items:center;justify-content:center;margin-top:12px;color:#10428c;font:600 16px/1 'Cormorant Garamond',Georgia,serif}
+.explore-brand-offer{max-width:100%;margin-top:6px;color:#262626;font-size:14px;font-weight:400;line-height:1.2;white-space:nowrap}
+@media(min-width:640px){.explore-brand-card{flex-basis:calc((100% - 32px)/3);padding:16px}}
+@media(min-width:1024px){.explore-brand-card{flex-basis:calc((100% - 64px)/5)}}
+@media(max-width:480px){.explore-top-brands-inner{width:calc(100% - 32px)}.explore-brand-card{flex-basis:72%;padding:12px}.explore-brand-offer{font-size:14px}}

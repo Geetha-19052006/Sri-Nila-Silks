@@ -1,0 +1,22 @@
+﻿.trending-videos{margin:48px 0;padding:48px 0;background:#fff;color:#161d5c}
+.trending-videos-inner{width:min(1240px,calc(100% - 64px));margin:0 auto}
+.trending-videos-heading{margin-bottom:30px;text-align:center}
+
+.trending-videos-heading p{margin:12px 0 0;color:#55566a;font-size:14px;line-height:1.6}
+
+.trending-videos-track-shell{position:relative}
+.trending-videos-track{display:flex;gap:18px;overflow-x:auto;padding:4px 1px 14px;scroll-behavior:smooth;scroll-snap-type:x mandatory;scrollbar-width:none}
+.trending-videos-track::-webkit-scrollbar{display:none}
+.trending-video-card{position:relative;flex:0 0 calc((100% - 54px)/4.3);aspect-ratio:9/16;overflow:hidden;border-radius:16px;background:#eceaf0;scroll-snap-align:start;cursor:pointer}
+.trending-video-media{display:block;width:100%;height:100%;object-fit:cover}
+.trending-video-controls{position:absolute;right:10px;bottom:10px;display:flex;gap:8px}
+.trending-video-controls button,.trending-videos-arrow{display:grid;place-items:center;border:1px solid #ffffffa8;border-radius:50%;background:#fff;color:#161d5c;box-shadow:0 3px 12px #161d5c24;transition:transform .18s ease,background .18s ease}
+.trending-video-controls button{width:38px;height:38px}
+.trending-video-controls button:hover,.trending-videos-arrow:hover{transform:scale(1.06);background:#fffaf4}
+.trending-videos-arrow{position:absolute;z-index:2;top:50%;width:44px;height:44px;transform:translateY(-50%)}
+.trending-videos-arrow:hover{transform:translateY(-50%) scale(1.06)}
+.trending-videos-arrow-left{left:-22px}
+.trending-videos-arrow-right{right:-22px}
+@media(min-width:768px){.trending-videos{margin:64px 0;padding:64px 0}}
+@media(max-width:1050px){.trending-video-card{flex-basis:calc((100% - 36px)/3.25)}}
+@media(max-width:640px){.trending-videos{padding:56px 0}.trending-videos-inner{width:calc(100% - 36px)}.trending-videos-heading{margin-bottom:22px}.trending-videos-heading p{max-width:330px;margin:10px auto 0;font-size:13px}.trending-videos-track{gap:12px}.trending-video-card{flex-basis:calc((100% - 12px)/2)}.trending-videos-arrow{width:38px;height:38px}.trending-videos-arrow-left{left:-12px}.trending-videos-arrow-right{right:-12px}}

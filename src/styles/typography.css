@@ -1,0 +1,47 @@
+:root {
+  --font-sans: 'Assistant', 'Noto Sans Tamil', 'Inter', 'Plus Jakarta Sans', Arial, sans-serif;
+}
+
+html,
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+body,
+body :is(h1, h2, h3, h4, h5, h6, p, a, button, input, select, textarea, label, small, th, td, li, span) {
+  font-family: var(--font-sans) !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+[class*='price'],
+[class*='Price'] {
+  letter-spacing: -0.015em;
+}
+
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+button,
+a,
+input,
+select {
+  min-width: 0;
+}
+
+[lang='ta'] {
+  font-family: 'Noto Sans Tamil', 'Assistant', 'Inter', sans-serif;
+}
